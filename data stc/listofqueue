@@ -1,0 +1,27 @@
+#include<stdio.h>
+struct node{
+int data;
+struct node*next;
+};
+struct node*rear=NULL;
+struct node*front=NULL;
+struct node*create node(intvalue){
+struct node*new node=(struct node*)malloc(sizeof(structnode));
+newnode->data=value;
+newnode->next=NULL;
+}
+void enqueue(){
+int value;struct node*temp;
+if(front==NULL&&rear==NULL){
+printf("enter data\n");
+scanf("%d",&value);
+new node=createnode(value)
+front=newnode;
+rear=newnode
+}
+else
+{
+temp=front;
+while(temp->next!=null)
+{
+temp
